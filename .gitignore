@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info
+.pytest_cache
+.ipynb_checkpoints
+
+thumbs.db
+.DS_Store
+.idea
+
+# Local virtual environment
+.venv/
+
+# Meeting recordings, audio parts, transcripts and notes are client content:
+# keep them out of the repo, but keep the helper scripts.
+Meetings/**
+!Meetings/**/
+!Meetings/**/*.py
+
+# API keys, if ever saved inside the project
+*key*.txt
